@@ -69,7 +69,9 @@ Ecommerce-Sales-Analysis/
 
 Explore the interactive dashboard here:
 
-[View E-Commerce Sales Analysis Dashboard](YOUR_TABLEAU_PUBLIC_URL)
+[View E-Commerce Sales Analysis Dashboard]
+https://public.tableau.com/app/profile/raja.rajeswari.sivaprasad/viz/EcommerceSalesAnalysis_17961747841040/Dashboard1
+
 
 The dashboard includes:
 - Sales by Product
