@@ -50,3 +50,10 @@ Based on the sample e-commerce dataset:
 - Chennai generated the highest city-wise revenue: ₹57,500.
 - Ravi was the highest-spending customer: ₹56,000.
 - January 2026 revenue was ₹130,500.
+ ## Tools and Technologies
+
+- **SQL Server:** Database creation, data management, SQL queries, joins, and aggregate functions.
+- **Tableau Public:** Data visualization and interactive dashboard creation.
+- **CSV:** Dataset storage and data exchange.
+- **GitHub:** Project documentation and version control.
+
