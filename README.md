@@ -56,4 +56,33 @@ Based on the sample e-commerce dataset:
 - **Tableau Public:** Data visualization and interactive dashboard creation.
 - **CSV:** Dataset storage and data exchange.
 - **GitHub:** Project documentation and version control.
+  ## Project Structure
+
+Ecommerce-Sales-Analysis/
+│
+├── Customers.csv
+├── Products.csv
+├── Orders.csv
+├── Ecommerce_Sales_Analysis_Complete.sql
+└── README.md
+## Tableau Dashboard
+
+Explore the interactive dashboard here:
+
+[View E-Commerce Sales Analysis Dashboard](YOUR_TABLEAU_PUBLIC_URL)
+
+The dashboard includes:
+- Sales by Product
+- Category-wise Sales
+- City-wise Revenue
+- Customer-wise Spending
+- Monthly Sales Trend
+
+## Conclusion
+
+This project provided practical experience in SQL-based data analysis and Tableau visualization.
+
+By analysing e-commerce sales data, I identified top-performing products, customer spending patterns, category-wise revenue, and city-wise sales performance.
+
+This project helped me improve my skills in SQL Server, data analysis, data visualization, and business problem-solving.
 
