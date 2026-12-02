@@ -12,3 +12,11 @@ https://public.tableau.com/app/profile/raja.rajeswari.sivaprasad/viz/EcommerceSa
 - SQL Server
 - Tableau Public
 - CSV
+
+## Project Overview
+
+This project focuses on analysing e-commerce sales data using SQL Server and Tableau Public.
+
+The objective is to understand customer purchasing behaviour, product performance, category-wise sales, and revenue distribution across different cities.
+
+SQL was used for data analysis, and Tableau was used to create an interactive dashboard for visualising business insights.
