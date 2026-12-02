@@ -21,10 +21,32 @@ The objective is to understand customer purchasing behaviour, product performanc
 
 SQL was used for data analysis, and Tableau was used to create an interactive dashboard for visualising business insights.
 
-## Project Overview
+## Business Questions
 
-This project focuses on analysing e-commerce sales data using SQL Server and Tableau Public.
+The project answers the following business questions:
 
-The objective is to understand customer purchasing behaviour, product performance, category-wise sales, and revenue distribution across different cities.
+1. What is the total revenue generated?
+2. Which products generate the highest revenue?
+3. Which product category performs best?
+4. Which city generates the highest sales?
+5. Which customers spend the most?
+6. What is the monthly sales performance?
+7. What is the total quantity of products sold?
 
-SQL was used for data analysis, and Tableau was used to create an interactive dashboard for visualising business insights.
+## Key Findings
+
+Based on the sample e-commerce dataset:
+
+- Total Customers: 5
+- Total Products: 5
+- Total Orders: 6
+- Total Quantity Sold: 8
+- Total Revenue: ₹130,500
+
+### Top Business Insights
+
+- Laptop generated the highest product revenue: ₹55,000.
+- Electronics was the highest-performing category: ₹125,000.
+- Chennai generated the highest city-wise revenue: ₹57,500.
+- Ravi was the highest-spending customer: ₹56,000.
+- January 2026 revenue was ₹130,500.
